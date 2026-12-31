@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://albertsilva524-commits.github.io/loja-meryam-perfumes/sitemap.xml
